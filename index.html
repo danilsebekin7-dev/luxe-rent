@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE RENT - Аренда дизайнерской одежды</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">LUXE RENT</div>
+            <nav>
+                <ul>
+                    <li><a href="#home">Главная</a></li>
+                    <li><a href="#catalog">Каталог</a></li>
+                    <li><a href="#how">Как это работает</a></li>
+                    <li><a href="#pricing">Тарифы</a></li>
+                    <li><a href="#about">О нас</a></li>
+                    <li><a href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <i class="fas fa-search"></i>
+                <i class="fas fa-heart"></i>
+                <i class="fas fa-shopping-bag"></i>
+                <a href="#" class="btn-login">Войти</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Носите мечты, а не покупайте их</h1>
+            <p>Аренда премиальной дизайнерской одежды от мировых брендов по доступным ценам</p>
+            <div class="hero-buttons">
+                <a href="#catalog" class="btn-primary">Смотреть коллекцию</a>
+                <a href="#how" class="btn-secondary">Как арендовать</a>
+            </div>
+            <div class="hero-features">
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>500+ брендов</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Доставка за 24 часа</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Профессиональная чистка</span>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-check-circle"></i>
+                    <span>Страховка включена</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works -->
+    <section class="how-it-works" id="how">
+        <h2 class="section-title">Простой процесс аренды</h2>
+        <div class="steps-grid">
+            <div class="step-card">
+                <div class="step-number">1</div>
+                <h3>Выберите стиль</h3>
+                <p>Просмотрите каталог и выберите понравившиеся вещи из коллекции мировых брендов</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">2</div>
+                <h3>Забронируйте</h3>
+                <p>Укажите даты аренды и оформите заказ онлайн за несколько минут</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">3</div>
+                <h3>Получите доставку</h3>
+                <p>Курьер привезет одежду в идеальном состоянии прямо к вашей двери</p>
+            </div>
+            <div class="step-card">
+                <div class="step-number">4</div>
+                <h3>Верните после использования</h3>
+                <p>Бесплатная обратная доставка - просто упакуйте и вызовите курьера</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="catalog">
+        <h2 class="section-title">Популярные категории</h2>
+        <div class="categories-grid">
+            <div class="category-card">
+                <img src="images/image2.png" alt="Вечерние платья">
+                <div class="category-overlay">
+                    <h3>Вечерние платья</h3>
+                    <p>245 товаров</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/image3.png" alt="Деловые костюмы">
+                <div class="category-overlay">
+                    <h3>Деловые костюмы</h3>
+                    <p>189 товаров</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/image4.png" alt="Свадебные наряды">
+                <div class="category-overlay">
+                    <h3>Свадебные наряды</h3>
+                    <p>156 товаров</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/image5.png" alt="Сумки">
+                <div class="category-overlay">
+                    <h3>Сумки премиум-класса</h3>
+                    <p>312 товаров</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/image6.png" alt="Обувь">
+                <div class="category-overlay">
+                    <h3>Дизайнерская обувь</h3>
+                    <p>278 товаров</p>
+                </div>
+            </div>
+            <div class="category-card">
+                <img src="images/image7.png" alt="Украшения">
+                <div class="category-overlay">
+                    <h3>Ювелирные украшения</h3>
+                    <p>198 товаров</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="featured">
+        <h2 class="section-title">Новинки этой недели</h2>
+        <div class="products-slider">
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/image8.png" alt="Платье">
+                    <span class="badge">NEW</span>
+                    <div class="wishlist-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Gucci</div>
+                    <div class="product-name">Шелковое вечернее платье</div>
+                    <div class="product-price">от 4 500 ₽/день</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/image9.png" alt="Сумка">
+                    <span class="badge">ХИТ</span>
+                    <div class="wishlist-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Louis Vuitton</div>
+                    <div class="product-name">Кожаная сумка Monogram</div>
+                    <div class="product-price">от 3 200 ₽/день</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star-half-alt"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/image10.png" alt="Обувь">
+                    <div class="wishlist-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Christian Louboutin</div>
+                    <div class="product-name">Туфли на шпильке</div>
+                    <div class="product-price">от 2 800 ₽/день</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                </div>
+            </div>
+            <div class="product-card">
+                <div class="product-image">
+                    <img src="images/image11.png" alt="Костюм">
+                    <span class="badge">NEW</span>
+                    <div class="wishlist-btn">
+                        <i class="far fa-heart"></i>
+                    </div>
+                </div>
+                <div class="product-info">
+                    <div class="product-brand">Versace</div>
+                    <div class="product-name">Классический костюм</div>
+                    <div class="product-price">от 5 100 ₽/день</div>
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="far fa-star"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing -->
+    <section class="pricing" id="pricing">
+        <h2 class="section-title">Тарифные планы</h2>
+        <div class="pricing-grid">
+            <div class="pricing-card">
+                <h3>Базовый</h3>
+                <div class="price">2 990 ₽<span>/мес</span></div>
+                <ul class="features-list">
+                    <li>✓ До 3 вещей одновременно</li>
+                    <li>✓ Аренда до 7 дней</li>
+                    <li>✓ Стандартная доставка</li>
+                    <li>✓ Базовая поддержка</li>
+                    <li class="disabled">✗ Персональный стилист</li>
+                </ul>
+                <a href="#" class="btn-pricing">Выбрать план</a>
+            </div>
+            <div class="pricing-card featured">
+                <div class="popular-badge">ПОПУЛЯРНЫЙ</div>
+                <h3>Премиум ⭐</h3>
+                <div class="price">5 990 ₽<span>/мес</span></div>
+                <ul class="features-list">
+                    <li>✓ До 7 вещей одновременно</li>
+                    <li>✓ Аренда до 14 дней</li>
+                    <li>✓ Экспресс-доставка</li>
+                    <li>✓ Приоритетная поддержка</li>
+                    <li class="disabled">✗ Персональный стилист</li>
+                </ul>
+                <a href="#" class="btn-pricing">Выбрать план</a>
+            </div>
+            <div class="pricing-card">
+                <h3>VIP 👑</h3>
+                <div class="price">12 990 ₽<span>/мес</span></div>
+                <ul class="features-list">
+                    <li>✓ Неограниченное количество</li>
+                    <li>✓ Гибкие сроки аренды</li>
+                    <li>✓ Бесплатная доставка</li>
+                    <li>✓ Персональный стилист</li>
+                    <li>✓ Бесплатная химчистка</li>
+                </ul>
+                <a href="#" class="btn-pricing">Выбрать план</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="reviews">
+        <h2 class="section-title">Отзывы наших клиентов</h2>
+        <div class="reviews-grid">
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/image12.png" alt="Анна" class="review-avatar">
+                    <div>
+                        <div class="review-name">Анна М.</div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"Отличный сервис! Арендовала платье на свадьбу подруги - качество превзошло все ожидания. Доставка была быстрой, а возврат максимально удобным."</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/image13.png" alt="Михаил" class="review-avatar">
+                    <div>
+                        <div class="review-name">Михаил К.</div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"Пользуюсь VIP-тарифом уже полгода. Возможность менять гардероб каждый месяц - это просто мечта! Особенно ценю персонального стилиста."</p>
+            </div>
+            <div class="review-card">
+                <div class="review-header">
+                    <img src="images/image14.png" alt="Елена" class="review-avatar">
+                    <div>
+                        <div class="review-name">Елена В.</div>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                </div>
+                <p class="review-text">"Наконец-то могу позволить себе носить брендовые вещи без огромных затрат. Все вещи в идеальном состоянии, как новые!"</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq">
+        <h2 class="section-title">Частые вопросы</h2>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Что делать, если вещь повредилась?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Все вещи застрахованы. В случае незначительных повреждений ремонт осуществляется за наш счет. При серьезных повреждениях взимается компенсация согласно тарифам страхования.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Можно ли продлить срок аренды?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Да, вы можете продлить аренду через личный кабинет или связавшись с нашей поддержкой. Продление возможно при условии, что вещь не забронирована другим клиентом.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Как происходит возврат?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Мы организуем бесплатную обратную доставку. Просто упакуйте вещь в оригинальную упаковку и вызовите курьера через наше приложение или сайт.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Есть ли залог?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>Для новых клиентов требуется небольшой залог, который возвращается после первого успешного возврата. Для постоянных клиентов залог не требуется.</p>
+            </div>
+        </div>
+        <div class="faq-item">
+            <div class="faq-question">
+                <span>Какие размеры доступны?</span>
+                <i class="fas fa-chevron-down"></i>
+            </div>
+            <div class="faq-answer">
+                <p>В нашем каталоге представлены размеры от XS до XXL. Точные размерные сетки указаны на странице каждого товара. Также доступна консультация стилиста по подбору размера.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contacts">
+        <div class="footer-grid">
+            <div class="footer-section">
+                <h4>О компании</h4>
+                <p class="footer-description">LUXE RENT - premier сервис аренды дизайнерской одежды и аксессуаров в России. Мы делаем люкс доступным для каждого.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-telegram"></i></a>
+                    <a href="#"><i class="fab fa-vk"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-section">
+                <h4>Каталог</h4>
+                <ul>
+                    <li><a href="#">Все категории</a></li>
+                    <li><a href="#">Новые поступления</a></li>
+                    <li><a href="#">Распродажа</a></li>
+                    <li><a href="#">Бренды</a></li>
+                    <li><a href="#">Подарочные сертификаты</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Помощь</h4>
+                <ul>
+                    <li><a href="#">Как арендовать</a></li>
+                    <li><a href="#">Доставка и возврат</a></li>
+                    <li><a href="#">Размерная сетка</a></li>
+                    <li><a href="#">Уход за вещами</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Контакты</h4>
+                <ul class="contact-list">
+                    <li><i class="fas fa-phone"></i> +7 (495) 123-45-67</li>
+                    <li><i class="fas fa-envelope"></i> info@luxerent.ru</li>
+                    <li><i class="fas fa-map-marker-alt"></i> Москва, ул. Тверская, 15</li>
+                    <li><i class="fas fa-clock"></i> Пн-Вс: 10:00 - 22:00</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 LUXE RENT. Все права защищены | <a href="#">Политика конфиденциальности</a> | <a href="#">Условия использования</a></p>
+        </div>
+    </footer>
+
+    <!-- Chat Button -->
+    <div class="chat-button">
+        <i class="fas fa-comments"></i>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
